@@ -1,5 +1,6 @@
 # Required check on main. Every heading, section/rule/decision id, term and key concept of
-# the hub baseline must still be present: .github/no-removal/v2.0-baseline.tsv from v2.0.0 on
+# the hub baseline must still be present: .github/no-removal/v2.3-baseline.tsv from v2.3.0 on
+# (the v2.0 rows, eight labels in American spelling, DR-0057), v2.0-baseline.tsv from v2.0.0 on
 # (generated from the clean texts, DR-0047), v1.4-baseline.tsv before it; the check picks the
 # baseline of the release the texts are at (state.json).
 # Presence only, never definition text. A HOAC term must stand on its own heading, glossary
@@ -26,7 +27,7 @@ jobs:
           TRUSTED: ${{ github.event.pull_request.base.sha || github.sha }}
           EVENT: ${{ github.event_name }}
           BASE: ${{ github.event.pull_request.base.sha }}
-          FILES: ".github/scripts/check_no_removal.py .github/no-removal/v1.4-baseline.tsv .github/no-removal/v2.0-baseline.tsv"
+          FILES: ".github/scripts/check_no_removal.py .github/no-removal/v1.4-baseline.tsv .github/no-removal/v2.0-baseline.tsv .github/no-removal/v2.3-baseline.tsv"
         run: |
           # The check that judges a change is always the copy on the base branch (main),
           # read with git show, never the working tree of the pull request.
