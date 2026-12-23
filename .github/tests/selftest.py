@@ -101,6 +101,16 @@ def drop_hoac_lead(d):
     sub(d / "49GAION.md", "- **HOAC = Human", "- **H.O.A.C. = Human")
     assert "HOAC" in (d / "49GAION.md").read_text()
 nr_case("current tree passes", lambda d: None)
+def at_release(d, version):
+    """Label the texts with a release and take one heading out, in either spelling."""
+    st = json.loads((d / "state.json").read_text()); st["version"] = version
+    (d / "state.json").write_text(json.dumps(st))
+    f = d / "49GAION-FRAMEWORK.md"; t = f.read_text(encoding="utf-8")
+    n = re.sub(r"^(#+) 2\. What an organi[sz]ation is$", r"\1 2. Renamed", t, flags=re.M)
+    assert n != t; f.write_text(n, encoding="utf-8")
+nr_case("texts at v2.3.0 are judged by the v2.3 baseline (DR-0057)", lambda d: at_release(d, "v2.3.0"), "heading 2. What an organization is")
+nr_case("texts at v2.10.0 are judged by the v2.3 baseline (DR-0057)", lambda d: at_release(d, "v2.10.0"), "heading 2. What an organization is")
+nr_case("texts at v2.2.1 are judged by the v2.0 baseline (DR-0057)", lambda d: at_release(d, "v2.2.1"), "heading 2. What an organisation is")
 nr_case("HOAC term taken off its definition lead (token left elsewhere) fails", drop_hoac_lead, "HOAC-TERM-NOT-ON-HEADING-OR-GLOSSARY-ROW")
 nr_case("HOAC glossary row renamed (token left elsewhere) fails",
         lambda d: sub(d / "upstream/49GAION-UPSTREAM.md", "| **Human hub / `[ORG]HOAC-TM`** |", "| **Human hub** |"), "HOAC-TERM-NOT-ON-HEADING-OR-GLOSSARY-ROW")
