@@ -6,9 +6,9 @@
 
 The single unit register of 49GAION itself, and the form every `[ORG]AION` uses for its own (Standard §4.4). One entry per AIOC, Pod or Cell. The register is append-only: entries are never edited or deleted; a retired entry stays, marked "Retired", and its code is never reused. A change of filler or of parent is a recorded event on the existing entry, never a new entry.
 
-Write rights are split: `[ORG]AIOC-OCO` writes the records of AI Cells; `[ORG]HOAC-TM` writes the records of human Cells. An event of a type on the Human Floor signature list (Standard §4.4, item 6), such as granting or widening access or changing a parent, is written only with that seat's signature; `[ORG]AIOC-OCO` cannot write it alone. Access opens only for an active Cell: an AI Cell whose filler has passed the seat's fixed test, or a human position for which the organisation's own mechanism has a credential in force; it closes automatically when an AI Cell's filler changes, the credential is revoked, or the Cell is retired (DR-0049). Within a Pod access does not pool. Each signature is recorded with the code of the Cell it is given for; two positions are two parties, whoever stands behind them (Standard §1.1, item 10; DR-0049).
+Write rights are split: `[ORG]AIOC-OCO` writes the records of AI Cells; `[ORG]HOAC-TM` writes the records of human Cells. An event of a type on the Human Floor signature list (Standard §4.4, item 6), such as granting or widening access or changing a parent, is written only with that seat's signature; `[ORG]AIOC-OCO` cannot write it alone. Access opens only for an active Cell: an AI Cell whose filler has passed the seat's fixed test, or a human position for which the organization's own mechanism has a credential in force; it closes automatically when an AI Cell's filler changes, the credential is revoked, or the Cell is retired (DR-0049). Within a Pod access does not pool. Each signature is recorded with the code of the Cell it is given for; two positions are two parties, whoever stands behind them (Standard §1.1, item 10; DR-0049).
 
-**Reading note (DR-0041).** Where an organisation has no separate `[ORG]AIOC-OCO`, its records of AI Cells are written by the hub of the operation, the Top Management Group, under the same signatures.
+**Reading note (DR-0041).** Where an organization has no separate `[ORG]AIOC-OCO`, its records of AI Cells are written by the hub of the operation, the Top Management Group, under the same signatures.
 
 **Reading note (DR-0015).** Two positions are two parties (Standard §1.1, item 10). Each signature is still recorded with the code of the Cell it is given for; the flag on "dual approval by the same person" is superseded, and nothing compares the occupants behind two Cells. The event "compensating control recorded, reviewed or ended" (Event types, below) is top management's own record; no rule or check requires it (Standard §4.4, item 12).
 
@@ -22,7 +22,7 @@ An empty seat returns accountability to whoever delegated it, suspends any AI au
 
 **Correction (2026-10-13, DR-0007).** The GOV row above was corrected to seat only under DR-0007: it names the seat, the governing seat (GOV) of 49GAION, and no filler. Fillers are kept in the private holders register (see Holders below).
 
-**Correction (2026-10-29, DR-0052).** The GOV row and the correction note above name the private holders register, which DR-0049 withdrew. They stay as written (append-only). From DR-0049 on, they read: the GOV row names the seat, and who holds it is the organisation's own mechanism, outside the system and outside every repository (Standard §4.4, item 3); its Filler cell reads "held".
+**Correction (2026-10-29, DR-0052).** The GOV row and the correction note above name the private holders register, which DR-0049 withdrew. They stay as written (append-only). From DR-0049 on, they read: the GOV row names the seat, and who holds it is the organization's own mechanism, outside the system and outside every repository (Standard §4.4, item 3); its Filler cell reads "held".
 
 ## Events
 
@@ -37,8 +37,8 @@ The register records these events (DR-0007), each with its date, the signature I
 
 - label assigned, moved or removed;
 - delegation granted, varied, revoked or expired;
-- acting start and acting end (withdrawn, DR-0049: the organisation's own mechanism);
-- absent and returned (withdrawn, DR-0049: the organisation's own mechanism);
+- acting start and acting end (withdrawn, DR-0049: the organization's own mechanism);
+- absent and returned (withdrawn, DR-0049: the organization's own mechanism);
 - stopped and restarted;
 - filler-kind changed;
 - test passed or failed;
@@ -59,7 +59,7 @@ The register records these events (DR-0007), each with its date, the signature I
 
 ## Holders
 
-Who holds a human Cell is kept by the organisation's own mechanism, outside the system and outside every repository; the unit register carries structure only (Standard §4.4, item 3; DR-0049). Until DR-0049, names of fillers were kept in a separate holders register keyed by Cell code, in a private store outside this repository. The GOV row was corrected to seat only on 2026-10-13 (DR-0007) and is read by position since DR-0049 (correction of 2026-10-29, DR-0052).
+Who holds a human Cell is kept by the organization's own mechanism, outside the system and outside every repository; the unit register carries structure only (Standard §4.4, item 3; DR-0049). Until DR-0049, names of fillers were kept in a separate holders register keyed by Cell code, in a private store outside this repository. The GOV row was corrected to seat only on 2026-10-13 (DR-0007) and is read by position since DR-0049 (correction of 2026-10-29, DR-0052).
 
-Columns: **Seat** (name of the seat), **Code** (the fixed code of the AIOC, Pod or Cell; Naming Standard R14, R15), **Kind** (AIOC, POD, CELL), **Type** (the card type, from the organisation's open list), **HOAC** (GOV, TM, ACS or none), **Parent** (the code of the part that holds it, or `none` at the top), **Filler** (for an AI Cell, the agent; for a human Cell, "held" or "empty", never a person; for a Pod or AIOC, "none"; DR-0049), **Filler kind** (human or AI), **Delegated by** (the seat that delegated it, and what was delegated), **Date** (from), **Record** (decision record and quote ID), **Status** (Filled, Empty, Active, Retired; Ended, the earlier name, equals Retired).
+Columns: **Seat** (name of the seat), **Code** (the fixed code of the AIOC, Pod or Cell; Naming Standard R14, R15), **Kind** (AIOC, POD, CELL), **Type** (the card type, from the organization's open list), **HOAC** (GOV, TM, ACS or none), **Parent** (the code of the part that holds it, or `none` at the top), **Filler** (for an AI Cell, the agent; for a human Cell, "held" or "empty", never a person; for a Pod or AIOC, "none"; DR-0049), **Filler kind** (human or AI), **Delegated by** (the seat that delegated it, and what was delegated), **Date** (from), **Record** (decision record and quote ID), **Status** (Filled, Empty, Active, Retired; Ended, the earlier name, equals Retired).
 
