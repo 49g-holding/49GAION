@@ -64,7 +64,7 @@ README.md	id	HF-19
 49GAION-FRAMEWORK.md	heading	Part A · What 49GAION is
 49GAION-FRAMEWORK.md	heading	1. The definition
 49GAION-FRAMEWORK.md	id	Heading 1
-49GAION-FRAMEWORK.md	heading	2. What an organization is
+49GAION-FRAMEWORK.md	heading	2. What an organisation is
 49GAION-FRAMEWORK.md	id	Heading 2
 49GAION-FRAMEWORK.md	heading	3. AI-native
 49GAION-FRAMEWORK.md	id	Heading 3
@@ -90,7 +90,7 @@ README.md	id	HF-19
 49GAION-FRAMEWORK.md	id	Heading 12
 49GAION-FRAMEWORK.md	heading	13. The core
 49GAION-FRAMEWORK.md	id	Heading 13
-49GAION-FRAMEWORK.md	heading	14. The organization's rules are its IP
+49GAION-FRAMEWORK.md	heading	14. The organisation's rules are its IP
 49GAION-FRAMEWORK.md	id	Heading 14
 49GAION-FRAMEWORK.md	heading	15. Its capabilities
 49GAION-FRAMEWORK.md	id	Heading 15
@@ -238,7 +238,7 @@ upstream/49GAION-UPSTREAM.md	term	Structural Adaptation
 upstream/49GAION-UPSTREAM.md	term	Live
 upstream/49GAION-UPSTREAM.md	term	AIOC / `[ORG]AIOC-*`
 upstream/49GAION-UPSTREAM.md	term	HOAC / `[ORG]HOAC-*`
-upstream/49GAION-UPSTREAM.md	term	Human Oversight & Accountability Center
+upstream/49GAION-UPSTREAM.md	term	Human Oversight & Accountability Centre
 upstream/49GAION-UPSTREAM.md	term	Cell / `[ORG]CELL-*`
 upstream/49GAION-UPSTREAM.md	term	Pod / `[ORG]POD-*`
 upstream/49GAION-UPSTREAM.md	term	Filler
@@ -322,17 +322,17 @@ upstream/49GAION-UPSTREAM.md	term	Mother repository
 upstream/49GAION-UPSTREAM.md	term	Parts
 upstream/49GAION-UPSTREAM.md	term	Products
 upstream/49GAION-UPSTREAM.md	term	Assembly
-upstream/49GAION-UPSTREAM.md	term	49GAION Organization Design and Delivery
+upstream/49GAION-UPSTREAM.md	term	49GAION Organisation Design and Delivery
 upstream/49GAION-UPSTREAM.md	term	Operations Event Register / `[ORG]AIOC-OER`
 upstream/49GAION-UPSTREAM.md	term	Register entry
 upstream/49GAION-UPSTREAM.md	term	Formal act
-upstream/49GAION-UPSTREAM.md	term	49GAION Organization Memory
+upstream/49GAION-UPSTREAM.md	term	49GAION Organisation Memory
 upstream/49GAION-UPSTREAM.md	term	Design chain
-upstream/49GAION-UPSTREAM.md	term	Method catalog
+upstream/49GAION-UPSTREAM.md	term	Method catalogue
 upstream/49GAION-UPSTREAM.md	term	Strategy frame
 upstream/49GAION-UPSTREAM.md	term	Value case
 upstream/49GAION-UPSTREAM.md	term	Activity profile
-upstream/49GAION-UPSTREAM.md	term	Organization dictionary
+upstream/49GAION-UPSTREAM.md	term	Organisation dictionary
 upstream/49GAION-UPSTREAM.md	term	Engine register
 upstream/49GAION-UPSTREAM.md	term	Two positions, two parties
 upstream/49GAION-UPSTREAM.md	term	Present as a position
@@ -396,7 +396,7 @@ standards/49GAION-NAMING-STANDARD.md	heading	R9. Repositories
 standards/49GAION-NAMING-STANDARD.md	heading	R10. Signed identities never change name silently
 standards/49GAION-NAMING-STANDARD.md	heading	R11. Outside text
 standards/49GAION-NAMING-STANDARD.md	heading	R12. 49GAION capabilities are named by function
-standards/49GAION-NAMING-STANDARD.md	heading	R13. The prefix comes from the organization's brand; HOAC
+standards/49GAION-NAMING-STANDARD.md	heading	R13. The prefix comes from the organisation's brand; HOAC
 standards/49GAION-NAMING-STANDARD.md	heading	R14. A unit's place is a field, never part of its code
 standards/49GAION-NAMING-STANDARD.md	heading	R15. Pods and Cells
 standards/49GAION-NAMING-STANDARD.md	heading	R16. The Chief of Staff, written COS (DR-0028)
