@@ -1,6 +1,6 @@
 # Adopting 49GAION
 
-**One page for an organization that will run on 49GAION: what to do first, and with which text.** Where this page and the complete definition differ, the definition governs (`49GAION-FRAMEWORK.md`).
+**One page for an organization that adopts 49GAION: what to do first, and with which text.** Where this page and the complete definition differ, the definition governs (`49GAION-FRAMEWORK.md`).
 
 ## Before you start
 
