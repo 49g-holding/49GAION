@@ -72,6 +72,6 @@ The 49GAION Operating Protocol sets how AIOCs, Pods, Cells and the parts work to
 
 ## Version
 
-`v2.3.0`, approved by the governing seat (GOV) of 49GAION. Release notes: [`RELEASE-NOTES/`](RELEASE-NOTES/).
+`v2.3.0`, proposed; it awaits the word of the governing seat (GOV) of 49GAION (DR-0057). Release notes: [`RELEASE-NOTES/`](RELEASE-NOTES/).
 
 Powered by 49GAION
